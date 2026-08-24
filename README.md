@@ -1,0 +1,1 @@
+A simple auth page.
